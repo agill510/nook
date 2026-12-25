@@ -1,0 +1,23 @@
+/** Book genres as Open Library subject slugs, so a later recommendations feed can read openlibrary.org/subjects/<slug>.json. */
+export const BOOK_GENRES: { id: string; name: string }[] = [
+  { id: 'fantasy', name: 'Fantasy' },
+  { id: 'science_fiction', name: 'Sci-fi' },
+  { id: 'mystery_and_detective_stories', name: 'Mystery' },
+  { id: 'thriller', name: 'Thriller' },
+  { id: 'romance', name: 'Romance' },
+  { id: 'horror', name: 'Horror' },
+  { id: 'historical_fiction', name: 'Historical fiction' },
+  { id: 'literary_fiction', name: 'Literary fiction' },
+  { id: 'young_adult_fiction', name: 'Young adult' },
+  { id: 'classic_literature', name: 'Classics' },
+  { id: 'graphic_novels', name: 'Graphic novels' },
+  { id: 'poetry', name: 'Poetry' },
+  { id: 'biography', name: 'Biography' },
+  { id: 'history', name: 'History' },
+  { id: 'true_crime', name: 'True crime' },
+  { id: 'self-help', name: 'Self-help' },
+  { id: 'business', name: 'Business' },
+  { id: 'psychology', name: 'Psychology' },
+  { id: 'science', name: 'Science' },
+  { id: 'humor', name: 'Humour' },
+];
